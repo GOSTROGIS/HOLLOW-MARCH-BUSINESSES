@@ -93,6 +93,15 @@ here, so every published point lies inside its region.
 | white-meridian | 155 | 93 | 0 | 62 |
 | white-wells | 59 | 42 | 2 | 15 |
 
+Full records written back to the private BUSLOC repos:
+700 net-new OSM records — BUSLOC1 (BC) 108, BUSLOC4 (YT) 20,
+BUSLOC5 (WA 182, ID 7, AK 2) 191, BUSLOC6 (CA) 47,
+BUSLOC7 (CA part 2) 61, BUSLOC8 (NV 256, UT 17) 273 — each as a
+new shard with index and funnel-catalogue counts updated and
+read back from origin. Four large-polygon records whose centres
+lie across a border were moved to their correct jurisdiction
+(2 AK, 2 CA) after reverse-geocode verification.
+
 Known thin ground remains where the real place is near-empty
 (smothered-kiln is a ghost-town fjord; desert regions are
 genuinely sparse). Those points are the honest skeleton;
